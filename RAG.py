@@ -147,7 +147,7 @@ OLLAMA_URL = os.environ.get("OLLAMA_URL", "http://localhost:11434").rstrip("/")
 EMBED_MODEL = os.environ.get("EMBED_MODEL", "qllama/bge-m3")  # 与 Embedding.py 保持一致
 CHAT_MODEL = os.environ.get("OLLAMA_CHAT_MODEL", "qwen2.5:3b")
 
-DEEPSEEK_API_KEY="sk-966a0504e5a547e7a525d681c443ba01"
+DEEPSEEK_API_KEY="Your API Key"
 DEEPSEEK_BASE_URL = os.environ.get("DEEPSEEK_BASE_URL", "https://api.deepseek.com")
 DEEPSEEK_MODEL = os.environ.get("DEEPSEEK_MODEL", "deepseek-flash") or "Your API Key"
 LLM_MODE = os.environ.get("CZAI_LLM_MODE", "auto").strip().lower()  # auto | ollama | deepseek
