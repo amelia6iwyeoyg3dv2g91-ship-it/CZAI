@@ -149,7 +149,7 @@ CHAT_MODEL = os.environ.get("OLLAMA_CHAT_MODEL", "qwen2.5:3b")
 
 DEEPSEEK_API_KEY="sk-966a0504e5a547e7a525d681c443ba01"
 DEEPSEEK_BASE_URL = os.environ.get("DEEPSEEK_BASE_URL", "https://api.deepseek.com")
-DEEPSEEK_MODEL = os.environ.get("DEEPSEEK_MODEL", "deepseek-flash") or "sk-966a0504e5a547e7a525d681c443ba01"
+DEEPSEEK_MODEL = os.environ.get("DEEPSEEK_MODEL", "deepseek-flash") or "Your API Key"
 LLM_MODE = os.environ.get("CZAI_LLM_MODE", "auto").strip().lower()  # auto | ollama | deepseek
 
 
@@ -278,7 +278,7 @@ def _deepseek_chat_via_requests(
     enable_thinking: bool = True,
 ) -> str:
     """不依赖 openai SDK，直接用 requests 调用 DeepSeek Chat Completions API。"""
-    api_key = "sk-966a0504e5a547e7a525d681c443ba01"
+    api_key = "Your API Key"
     if not api_key:
         raise RuntimeError("未检测到环境变量 DEEPSEEK_API_KEY，无法调用 DeepSeek API。")
 
@@ -312,7 +312,7 @@ def call_deepseek_chat(
     system_prompt: str = "You are a helpful assistant.",
     enable_thinking: bool = True,
 ) -> str:
-    api_key = "sk-966a0504e5a547e7a525d681c443ba01"
+    api_key = "Your API Key"
     if not api_key:
         raise RuntimeError("未检测到环境变量 DEEPSEEK_API_KEY，无法调用 DeepSeek API。")
 
